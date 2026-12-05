@@ -104,3 +104,18 @@ drive.mount('/content/drive')
 %pip install uproot awkward mplhep scipy -q
 ```
 </details>
+## License & Citation
+
+This repository (including source code, simulation outputs, and figures) is licensed under an **Academic & Non-Commercial Use License**. Commercial use is strictly prohibited without prior written permission.
+
+If you use this code or dataset in your research, please cite:
+
+> **Mehmet Cem ATEŞ** (2026). *CMS-4Muon-Analysis*. GitHub repository: `https://github.com/Aansatz/CMS-4Muon-Analysis` (ORCID: [0009-0008-0413-4838](https://orcid.org/0009-0008-0413-4838))
+
+## License & Citation
+
+This repository is licensed under the **MIT License**.
+
+If you use this code or analysis pipeline in your work, please cite:
+
+> **Mehmet Cem ATEŞ** (2026). *CMS-4Muon-Analysis*. GitHub repository: `https://github.com/Aansatz/CMS-4Muon-Analysis` (ORCID: [0009-0008-0413-4838](https://orcid.org/0009-0008-0413-4838))

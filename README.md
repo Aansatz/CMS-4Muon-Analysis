@@ -119,3 +119,11 @@ This repository is licensed under the **MIT License**.
 If you use this code or analysis pipeline in your work, please cite:
 
 > **Mehmet Cem ATEŞ** (2026). *CMS-4Muon-Analysis*. GitHub repository: `https://github.com/Aansatz/CMS-4Muon-Analysis` (ORCID: [0009-0008-0413-4838](https://orcid.org/0009-0008-0413-4838))
+
+## License & Citation
+
+This repository is licensed under the **MIT License**.
+
+If you use this code or simulation setup in your research, please cite:
+
+> **Mehmet Cem ATEŞ** (2026). *air_shower_examples_geant4*. GitHub repository: `https://github.com/Aansatz/air_shower_examples_geant4` (ORCID: [0009-0008-0413-4838](https://orcid.org/0009-0008-0413-4838))
